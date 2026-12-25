@@ -27,7 +27,7 @@ console.log(skills[0]);
 
 // Object
 let student = {
-    name: "Anup",
+    name: "Anupam",
     age: 20,
     course: "BIT"
 };
