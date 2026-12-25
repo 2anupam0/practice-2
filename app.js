@@ -27,7 +27,7 @@ console.log(skills[0]);
 
 // Object
 let student = {
-    name: "Anupam",
+    name: "Anupam tiwari",
     age: 20,
     course: "BIT"
 };
@@ -39,7 +39,7 @@ function add(a, b) {
     return a + b;
 }
 
-console.log(add(10, 20));
+console.log(add(10, 20));git
 
 // Arrow Function
 const multiply = (a, b) => a * b;
